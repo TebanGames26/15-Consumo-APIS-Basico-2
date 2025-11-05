@@ -1,0 +1,66 @@
+{
+"results": [
+    {
+    "gender": "male",
+    "name": {
+        "title": "Mr",
+        "first": "Julius",
+        "last": "Elo"
+    },
+    "location": {
+        "street": {
+        "number": 7946,
+        "name": "Mannerheimintie"
+        },
+        "city": "Lahti",
+        "state": "Central Finland",
+        "country": "Finland",
+        "postcode": 88186,
+        "coordinates": {
+        "latitude": "-21.7457",
+        "longitude": "-13.7571"
+        },
+        "timezone": {
+        "offset": "+1:00",
+        "description": "Brussels, Copenhagen, Madrid, Paris"
+        }
+    },
+    "email": "julius.elo@example.com",
+    "login": {
+        "uuid": "607c560d-9e43-4bbf-90aa-2d257d1210ae",
+        "username": "purpleostrich252",
+        "password": "1111111",
+        "salt": "K4pnTT81",
+        "md5": "f7c37944babbf177c144a0598875f7cf",
+        "sha1": "ad385fc85f702b67f1d64b7adb416d9ca82006ab",
+        "sha256": "091d829e1f11b8976a8225b2b5b44217ab4017528e50c8f0a9f5166b69527c97"
+    },
+    "dob": {
+        "date": "1991-11-29T10:11:22.600Z",
+        "age": 33
+    },
+    "registered": {
+        "date": "2005-04-19T19:31:25.108Z",
+        "age": 20
+    },
+    "phone": "05-801-006",
+    "cell": "048-291-23-83",
+    "id": {
+        "name": "HETU",
+        "value": "NaNNA023undefined"
+    },
+    "picture": {
+        "large": "https://randomuser.me/api/portraits/men/34.jpg",
+        "medium": "https://randomuser.me/api/portraits/med/men/34.jpg",
+        "thumbnail": "https://randomuser.me/api/portraits/thumb/men/34.jpg"
+    },
+    "nat": "FI"
+    }
+],
+"info": {
+    "seed": "993bd79df212e986",
+    "results": 1,
+    "page": 1,
+    "version": "1.4"
+}
+}
